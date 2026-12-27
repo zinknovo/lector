@@ -1,4 +1,10 @@
 {
   "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
-  "python.analysis.extraPaths": ["${workspaceFolder}"]
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}"
+  ],
+  "java.compile.nullAnalysis.mode": "automatic",
+  "cursorpyright.analysis.extraPaths": [
+    "${workspaceFolder}"
+  ]
 }

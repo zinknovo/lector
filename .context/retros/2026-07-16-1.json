@@ -1,0 +1,42 @@
+{
+  "date": "2026-07-16",
+  "window": "7d",
+  "metrics": {
+    "commits": 46,
+    "contributors": 1,
+    "prs_merged": 0,
+    "insertions": 22305,
+    "deletions": 1875,
+    "net_loc": 20430,
+    "test_loc": 4852,
+    "test_ratio": 0.22,
+    "active_days": 2,
+    "sessions": 7,
+    "deep_sessions": 2,
+    "avg_session_minutes": 26,
+    "loc_per_session_hour": 3556,
+    "feat_pct": 0.39,
+    "fix_pct": 0.14,
+    "peak_hour": 11,
+    "ai_assisted_commits": 0,
+    "weighted_commits": 266
+  },
+  "authors": {
+    "Xintao Hu": {
+      "commits": 46,
+      "insertions": 22305,
+      "deletions": 1875,
+      "test_ratio": 0.22,
+      "top_area": "app/"
+    }
+  },
+  "version_range": ["0.0.0", "0.0.0"],
+  "streak_days": 1,
+  "tweetable": "Week of Jul 14: 46 commits (solo), +22.3k/-1.9k LOC, 22% tests, 17 features, peak: 11am | Streak: 1d",
+  "test_health": {
+    "total_test_files": 9,
+    "tests_added_this_period": 3,
+    "regression_test_commits": 0,
+    "test_files_changed": 3
+  }
+}
